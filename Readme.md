@@ -27,7 +27,8 @@ A modern web application built with **Next.js 16**, **TypeScript**, and **Tailwi
 1. Clone the repository:
 
 ```
-git clone \[https://github.com/\](https://github.com/)\<your-username\>/siliconforge-technologies.git  
+bash
+git clone [https://github.com/8790764-git/siliconforge-technologies.git](https://github.com/8790764-git/siliconforge-technologies.git)
 cd siliconforge-technologies
 ```
 
